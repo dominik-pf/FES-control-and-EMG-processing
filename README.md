@@ -1,5 +1,8 @@
 # Toward Automated EMG-Based FES Calibration: Detection of FES-Induced Functional Movements
 
+This work was focused on the investigation of M-wave (recorded via EMG) based gesture classification of FES-induced movements.
+
+
 !! Original code: @TUM/ITR !!
 
 General pipeline:
