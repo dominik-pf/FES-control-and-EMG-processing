@@ -1,0 +1,8 @@
+{
+"nb_channels": 8,
+"RecordSignals": 1,
+"saveFile": "NEMGdata\\k_l_1",
+"streamSignals": 1,
+"serverIP": "localhost",
+"port": 10353
+}

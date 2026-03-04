@@ -1,0 +1,8 @@
+{
+"nb_channels": 5,
+"RecordSignals": 1,
+"saveFile": data\mydata3",
+"streamSignals": 1,
+"serverIP": "localhost",
+"port": 10353
+}

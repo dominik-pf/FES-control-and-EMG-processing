@@ -1,0 +1,12 @@
+{
+  "Write": {
+    "IP": "localhost",
+    "Port": 66
+  },
+  "Read": {
+    "IP": "localhost",
+    "Port": 55
+  },
+  "Framerate": 30,
+  "DeviceID": 1
+}
